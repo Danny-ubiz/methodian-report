@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<title>דף הנחיתה למרפאות שיניים, לאישור</title>
+<meta property="og:title" content="דף הנחיתה למרפאות שיניים, לאישור">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1d1d1b; --yellow:#f5b324; --bg:#f4f2ee; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Assistant, sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid #e6e2da; padding:14px 20px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  h1 { margin:0; font-size:20px; font-weight:800; }
+  .note { margin:2px 0 0; font-size:14px; color:#5f5b53; }
+  .tabs { display:flex; gap:8px; }
+  .tabs button { font:inherit; font-weight:600; font-size:15px; border:2px solid var(--ink); background:#fff; color:var(--ink); border-radius:999px; padding:7px 18px; cursor:pointer; }
+  .tabs button.on { background:var(--ink); color:#fff; }
+  main { padding:24px 12px 60px; display:flex; justify-content:center; }
+  .view { display:none; }
+  .view.on { display:block; }
+  #desktop img { width:100%; max-width:1200px; display:block; box-shadow:0 6px 30px rgba(0,0,0,.12); border-radius:10px; }
+  #mobile img { width:390px; max-width:100%; display:block; box-shadow:0 6px 30px rgba(0,0,0,.12); border-radius:24px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>דף הנחיתה לבעלי מרפאות שיניים</h1>
+    <p class="note">עוד לא באוויר. הקמפיין במטא יוביל לכאן.</p>
+  </div>
+  <div class="tabs">
+    <button id="b-desktop" class="on" onclick="show('desktop')">מחשב</button>
+    <button id="b-mobile" onclick="show('mobile')">טלפון</button>
+  </div>
+</header>
+<main>
+  <div id="desktop" class="view on"><img src="desktop.jpg" alt="הדף במחשב"></div>
+  <div id="mobile" class="view"><img src="mobile.jpg" alt="הדף בטלפון"></div>
+</main>
+<script>
+function show(v){
+  for (const k of ['desktop','mobile']) {
+    document.getElementById(k).classList.toggle('on', k===v);
+    document.getElementById('b-'+k).classList.toggle('on', k===v);
+  }
+  window.scrollTo(0,0);
+}
+if (window.innerWidth < 700) show('mobile');
+</script>
+</body>
+</html>

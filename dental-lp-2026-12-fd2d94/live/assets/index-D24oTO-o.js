@@ -177,7 +177,7 @@ Error generating stack: `+s.message+`
       </div>
       <div><span class="n">03</span><h3>משרד פרסום רגיל</h3><p><span class="sl">הקמפיין רץ, אבל מה שמגיע זו רשימת שמות וטלפונים.</span> <span class="sl">החזרה אליהם עדיין על המזכירה.</span></p></div>
     </article>
-    <article class="c8 tile t-photo rv" style="--d:.08s;--ph:url(img/patient.jpg);--pos:50% 30%">
+    <article class="c8 tile t-photo rv" style="--d:.08s;--pos:50% 30%">
       <div class="race"><span>מרפאה א׳</span><span class="win">✓ מרפאה ב׳</span><span>מרפאה ג׳</span><span>מרפאה ד׳</span></div>
       <div><span class="n">04</span><h3>אתרי השוואה ורשתות</h3><p>המטופל משאיר פרטים בכמה מקומות, ומי שמתקשר ראשון לוקח אותו.</p></div>
     </article>

@@ -1,5 +1,5 @@
 // שומר את העמוד, התמונות והשוברים בטלפון כדי שהכול יעבוד גם בלי אינטרנט.
-const V = 'jp-4bd7e332fb';
+const V = 'jp-823a0d21a0';
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.add(new Request('./', { cache: 'reload' }))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(async ks => { const old = ks.filter(k => k.startsWith('jp-') && k !== V); const c = await caches.open(V); for (const k of old) { const o = await caches.open(k); for (const r of await o.keys()) if (/\/(i|b)\//.test(r.url) && !(await c.match(r))) await c.put(r, await o.match(r)); await caches.delete(k); } }).then(() => self.clients.claim())); });
 self.addEventListener('message', e => {
